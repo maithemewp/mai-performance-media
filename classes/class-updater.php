@@ -2,7 +2,7 @@
 
 namespace Mai\PerformanceMedia;
 
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 defined( 'ABSPATH' ) || exit;
 
