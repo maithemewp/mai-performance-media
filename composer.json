@@ -17,7 +17,7 @@
     ],
     "require": {
         "php": ">=8.1",
-        "yahnis-elsts/plugin-update-checker": "^5.5"
+        "yahnis-elsts/plugin-update-checker": "^6"
     },
     "require-dev": {
         "bizbudding/deployable-guard": "^1"
