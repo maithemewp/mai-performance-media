@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 (12/7/26)
+
+### Changed
+
+- Updated the plugin updater to version 6.0.
+
 ## 1.0.0 (11/17/26)
 
 ### Added
