@@ -1,0 +1,19 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Parameter \#1 \$query of method WP_HTML_Tag_Processor\:\:next_tag\(\) expects array\{tag_name\?\: string\|null, match_offset\?\: int\|null, class_name\?\: string\|null, tag_closers\?\: string\|null\}\|null, ''script'' given\.$#'
+			identifier: argument.type
+			count: 1
+			path: classes/class-embed-loading.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between '''' and non\-falsy\-string will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: classes/class-embed-loading.php
+
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 2
+			path: classes/class-mai-engine.php
