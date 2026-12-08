@@ -9,6 +9,7 @@ Updated: December 8, 2026 by Claude
   - PHPStan level 5, `composer stan`, baseline of 4 errors, `.github/workflows/phpstan.yml` from the guard template.
   - `config.platform.php` is 8.1 in `composer.json` and `tests/composer.json`, matching Requires PHP.
   - Fleet `.distignore` and `.gitattributes`.
+- December 8, 2026, WordPress 7.2 is out. The suite now runs on it: roots/wordpress-no-content 7.2 in `tests/composer.lock` (wp-phpunit stays 7.1.5, the newest published). All 172 tests passed with no changes. php-stubs/wordpress-stubs has no 7.2 release yet (newest v7.1.2).
 - Instagram, X, TikTok and Pinterest embed scripts load as their first embed nears the screen (`classes/class-embed-loading.php`, `assets/js/lazy-embeds.js`). Filter `mai_performance_media_lazy_embeds` turns it off.
 - Kept on purpose from the old plugin: `data-mpi-loading`, the `?mpi=` cache-buster, the `imgLoading` block attribute, the `image_loading` and `image_loading_count` settings, and every `field_63f9...` ACF key.
 
@@ -24,7 +25,7 @@ Updated: December 8, 2026 by Claude
 - Nothing.
 
 ## Verify
-- PHP tests: `composer test-setup` then `composer test` (172 tests on December 8, PHP 8.2 and 8.4). Test database `mai_performance_media_tests`, MySQL root at 127.0.0.1. Run them in a throwaway copy so the committed `vendor/` stays prod-only.
+- PHP tests: `composer test-setup` then `composer test` (172 tests on WordPress 7.2, December 8, PHP 8.2 and 8.4). Test database `mai_performance_media_tests`, MySQL root at 127.0.0.1. Run them in a throwaway copy so the committed `vendor/` stays prod-only.
 - `composer stan` after a dev install, in a throwaway copy.
 - `npm ci && npm run build`, then `git diff --stat -- build`.
 - `npm run check:embeds -- --block <hosts.json> <url>...` with a `?mpi=<random>` query: exit 0, every embed rendered, `scriptsAtLoad` 0 on posts with no embed in the first screen.
