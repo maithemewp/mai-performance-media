@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 (12/9/26)
+
+### Changed
+
+- Rebuilt the editor script with `@wordpress/scripts` 37.
+- [Developers] Plugin updates no longer download development files.
+
 ## 1.0.1 (12/7/26)
 
 ### Changed
