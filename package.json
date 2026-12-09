@@ -15,8 +15,7 @@
 		"check:embeds": "node bin/check-embeds.mjs"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^30.14.1",
-		"playwright": "^1.65.1",
-		"webpack-cli": "^6.0.1"
+		"@wordpress/scripts": "^37.3.0",
+		"playwright": "^1.65.2"
 	}
 }

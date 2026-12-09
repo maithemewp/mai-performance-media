@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Mai Performance Media
  * Description:       Loads each page's main image right away, lazy loads the rest, and loads social embeds as readers scroll to them.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.9
  * Requires PHP:      8.1
  * Author:            JiveDig
