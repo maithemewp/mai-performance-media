@@ -61,7 +61,6 @@ mix-manifest.json
 !/vendor/yahnis-elsts/
 # Auto-regenerates with the current git ref, so tracking it dirties
 # the tree after every commit.
-/vendor/composer/installed.php
 # Strauss (dev-only) pulls composer/composer + its deps, which physically
 # nest under vendor/composer/. They're dev tooling, absent from a --no-dev
 # install, and must not ship — re-ignore them under the composer/ allowlist.
