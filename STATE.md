@@ -3,7 +3,7 @@ Updated: December 8, 2026 by Claude
 
 ## Now
 - 1.0.1 is released (PUC 6.0). 1.0.0 went to 181 sites on November 18 and 19, 2026, replacing mai-performance-images. Spec `docs/specs/2026-11-17-lazy-embeds.md`, plan `docs/plans/2026-11-17-lazy-embeds.md`, runbook `docs/runbooks/2026-11-17-swap-to-mai-performance-media.md`.
-- December 8, 2026, fleet "current and consistent" pass on develop (plan `~/Plugins/.agents/2026-12-07-fleet-current-plan.md`):
+- December 8, 2026, fleet "current and consistent" pass on develop:
   - @wordpress/scripts 30 to 37, Playwright 1.65.2, webpack-cli removed (unused). Rebuilt: same file list, same script dependencies.
   - package-lock.json is tracked now. It was gitignored here, unlike every other fleet plugin.
   - PHPStan level 5, `composer stan`, baseline of 4 errors, `.github/workflows/phpstan.yml` from the guard template.
