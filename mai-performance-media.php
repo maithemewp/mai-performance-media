@@ -4,6 +4,7 @@
  * Description:       Loads each page's main image right away, lazy loads the rest, and loads social embeds as readers scroll to them.
  * Version:           1.0.2
  * Requires at least: 6.9
+ * Tested up to:      7.2
  * Requires PHP:      8.1
  * Author:            JiveDig
  * License:           GPL-2.0-or-later
