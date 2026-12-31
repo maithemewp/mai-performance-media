@@ -1,8 +1,8 @@
 # State
-Updated: December 8, 2026 by Claude
+Updated: December 31, 2026 by Claude
 
 ## Now
-- 1.0.1 is released (PUC 6.0). 1.0.0 went to 181 sites on November 18 and 19, 2026, replacing mai-performance-images. Spec `docs/specs/2026-11-17-lazy-embeds.md`, plan `docs/plans/2026-11-17-lazy-embeds.md`, runbook `docs/runbooks/2026-11-17-swap-to-mai-performance-media.md`.
+- 1.0.3 is released. It adds the shared PHP guard (`php-guard.php`), which turns the plugin off with a notice on PHP older than 8.1. It also moves to @wordpress/scripts 38 with an identical `build/`. 1.0.0 went to 181 sites on November 18 and 19, 2026, replacing mai-performance-images. Spec `docs/specs/2026-11-17-lazy-embeds.md`, plan `docs/plans/2026-11-17-lazy-embeds.md`, runbook `docs/runbooks/2026-11-17-swap-to-mai-performance-media.md`.
 - December 8, 2026, fleet "current and consistent" pass on develop:
   - @wordpress/scripts 30 to 37, Playwright 1.65.2, webpack-cli removed (unused). Rebuilt: same file list, same script dependencies.
   - package-lock.json is tracked now. It was gitignored here, unlike every other fleet plugin.
@@ -14,7 +14,6 @@ Updated: December 8, 2026 by Claude
 - Kept on purpose from the old plugin: `data-mpi-loading`, the `?mpi=` cache-buster, the `imgLoading` block attribute, the `image_loading` and `image_loading_count` settings, and every `field_63f9...` ACF key.
 
 ## Next
-- Release the fleet pass changes when Mike says (patch release).
 - Sites left out on purpose: non-Mai themes, sites with LiteSpeed Cache or Autoptimize lazy load, and full WP Rocket removal across the fleet (a separate job).
 - Check one TikTok post in a real browser once TikTok's embeds work again (TODO.md).
 - Update the outside references, runbook step 6.
